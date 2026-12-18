@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME  = 'your-dockerhub-user/shopzone'
+        IMAGE_NAME  = 'shameemk/shopzone'
         IMAGE_TAG   = "${env.BUILD_NUMBER}"
-        REGISTRY_ID = 'dockerhub-credentials'   // Jenkins credentials ID
+        REGISTRY_ID = 'docker-hub'   // Jenkins credentials ID
     }
 
     options {
