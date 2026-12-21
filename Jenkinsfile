@@ -54,7 +54,7 @@ pipeline {
             steps {
                 sh '''
                     docker rm -f shopzone || true
-                    docker run -d --name shopzone -p 8080:80 --restart unless-stopped $IMAGE_NAME:$IMAGE_TAG
+                    docker run -d --name shopzone -p 8081:80 --restart unless-stopped $IMAGE_NAME:$IMAGE_TAG
                 '''
             }
         }
