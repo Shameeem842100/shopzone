@@ -4,7 +4,7 @@ pipeline {
     environment {
         IMAGE_NAME  = 'shameemk/shopzone'
         IMAGE_TAG   = "${env.BUILD_NUMBER}"
-        REGISTRY_ID = 'docker-hub-id'   // Jenkins credentials ID
+        REGISTRY_ID = 'dockerhub-credentials'   // Jenkins credentials ID
     }
 
     options {
